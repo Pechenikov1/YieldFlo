@@ -40,7 +40,7 @@ Full instructions are in the in-app user manual (`Help` button, or [`YieldFlo/He
 - Two-point yield and moisture calibration workflows
 - Job history with reports and CSV export (RateController-compatible)
 - Imperial and metric units throughout
-- Multi-language UI (English, German, French, Dutch, Polish, Hungarian, Lithuanian, Russian)
+- Multi-language UI (English, Bulgarian, German, French, Dutch, Polish, Hungarian, Lithuanian, Russian)
 - CAN or WiFi/Ethernet module communication, selectable per install
 
 ## License

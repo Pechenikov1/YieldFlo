@@ -1,6 +1,7 @@
 using System.Drawing;
 using System.Windows.Forms;
 using YieldFlo.Classes;
+using YieldFlo.Language;
 
 namespace YieldFlo.Forms
 {
@@ -11,11 +12,11 @@ namespace YieldFlo.Forms
         private bool _dragging;
         private Point _dragStart;
 
-        public frmMsgBox(string message, string title = "Confirm")
+        public frmMsgBox(string message, string title = null)
         {
             TopMost = true;
             InitializeComponent();
-            lblTitle.Text = title;
+            lblTitle.Text = title ?? Lang.lgConfirm;
             lblMsg.Text   = message;
 
             FormPositions.Restore(this);

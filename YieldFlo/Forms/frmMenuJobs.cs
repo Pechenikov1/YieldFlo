@@ -89,7 +89,7 @@ namespace YieldFlo.Forms
         {
             int cur = cboField.SelectedIndex >= 0 ? _fieldIds[cboField.SelectedIndex] : -1;
             cboField.Items.Clear(); _fieldIds.Clear();
-            cboField.Items.Add("(none)"); _fieldIds.Add(-1);
+            cboField.Items.Add(Lang.lgNone); _fieldIds.Add(-1);
             foreach (var f in Core.Database.Fields.GetAll())
             { cboField.Items.Add(f.name); _fieldIds.Add(f.id); }
             int idx = _fieldIds.IndexOf(cur);
@@ -128,8 +128,8 @@ namespace YieldFlo.Forms
 
         private void frmMenuJobs_Shown(object sender, EventArgs e)
         {
-            KeyboardHelper.Wire(this, txtJobName, "Job Name");
-            KeyboardHelper.Wire(this, txtNotes, "Notes", append: true);
+            KeyboardHelper.Wire(this, txtJobName, Lang.lgKbJobName);
+            KeyboardHelper.Wire(this, txtNotes, Lang.lgKbNotes, append: true);
             btnJobsClose.Focus();
         }
 
@@ -172,7 +172,7 @@ namespace YieldFlo.Forms
             foreach (var p in Core.Database.Profiles.GetAll())
             { cboProfile.Items.Add(p.name); _profileIds.Add(p.id); }
 
-            cboField.Items.Add("(none)"); _fieldIds.Add(-1);
+            cboField.Items.Add(Lang.lgNone); _fieldIds.Add(-1);
             foreach (var f in Core.Database.Fields.GetAll())
             { cboField.Items.Add(f.name); _fieldIds.Add(f.id); }
 
@@ -188,7 +188,7 @@ namespace YieldFlo.Forms
             int pi = _profileIds.IndexOf(Core.ActiveProfileId);
             cboProfile.SelectedIndex = pi >= 0 ? pi : (cboProfile.Items.Count > 0 ? 0 : -1);
             cboField.SelectedIndex = 0;  // default "(none)"
-            txtJobName.Text = "Job " + DateTime.Now.ToString("yyyyMMdd-HHmm");
+            txtJobName.Text = Lang.lgJobNamePrefix + DateTime.Now.ToString("yyyyMMdd-HHmm");
         }
 
         private void LoadRecentJobs()
@@ -212,7 +212,7 @@ namespace YieldFlo.Forms
             {
                 var j = _jobData[i];
                 var item = lvJobs.Items.Add(j.jobName);
-                item.SubItems.Add(j.status);
+                item.SubItems.Add(LangCodes.JobStatus(j.status));
                 item.SubItems.Add(j.startedAt);
                 item.SubItems.Add(Props.DisplayArea(j.acres).ToString("F1"));
                 item.SubItems.Add(j.fieldName);

@@ -166,7 +166,7 @@ namespace YieldFlo.Forms
             this.lblReportNotesTitle.Name = "lblReportNotesTitle";
             this.lblReportNotesTitle.Size = new System.Drawing.Size(544, 28);
             this.lblReportNotesTitle.TabIndex = 12;
-            this.lblReportNotesTitle.Text = "Notes:";
+            this.lblReportNotesTitle.Text = Lang.lgNotes;
             //
             // lblReportNotes
             //
@@ -221,7 +221,7 @@ namespace YieldFlo.Forms
             this.Padding = new System.Windows.Forms.Padding(2);
             this.ShowInTaskbar = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Job Report";
+            this.Text = Lang.lgTitleJobReport;
             this.TopMost = true;
             this.Load += new System.EventHandler(this.frmJobReport_Load);
             this.pnlTitle.ResumeLayout(false);

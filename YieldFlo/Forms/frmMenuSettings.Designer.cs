@@ -62,7 +62,7 @@ namespace YieldFlo.Forms
             this.lblTitle.Name = "lblTitle";
             this.lblTitle.Size = new System.Drawing.Size(560, 48);
             this.lblTitle.TabIndex = 0;
-            this.lblTitle.Text = "Settings";
+            this.lblTitle.Text = Lang.lgTitleSettings;
             this.lblTitle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             //
             // pnlContent
@@ -100,9 +100,7 @@ namespace YieldFlo.Forms
             this.lblWifiInfo.Name = "lblWifiInfo";
             this.lblWifiInfo.Size = new System.Drawing.Size(544, 72);
             this.lblWifiInfo.TabIndex = 9;
-            this.lblWifiInfo.Text = "Connect the PC to the module\'s WiFi access point, a WiFi network, or by wired Eth" +
-    "ernet (W5500). Module setup page: http://192.168.200.1 (via the module\'s access " +
-    "point).";
+            this.lblWifiInfo.Text = Lang.lgWifiInfo;
             this.lblWifiInfo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // lblUnits
@@ -113,7 +111,7 @@ namespace YieldFlo.Forms
             this.lblUnits.Name = "lblUnits";
             this.lblUnits.Size = new System.Drawing.Size(300, 26);
             this.lblUnits.TabIndex = 0;
-            this.lblUnits.Text = "Units";
+            this.lblUnits.Text = Lang.lgUnits;
             // 
             // btnImperial
             // 
@@ -153,7 +151,7 @@ namespace YieldFlo.Forms
             this.lblNetwork.Name = "lblNetwork";
             this.lblNetwork.Size = new System.Drawing.Size(400, 26);
             this.lblNetwork.TabIndex = 6;
-            this.lblNetwork.Text = "Module Communication";
+            this.lblNetwork.Text = Lang.lgModuleComm;
             // 
             // btnEthernet
             // 
@@ -193,7 +191,7 @@ namespace YieldFlo.Forms
             this.lblCanDriver.Name = "lblCanDriver";
             this.lblCanDriver.Size = new System.Drawing.Size(267, 26);
             this.lblCanDriver.TabIndex = 10;
-            this.lblCanDriver.Text = "CAN Driver";
+            this.lblCanDriver.Text = Lang.lgCanDriver;
             // 
             // cbCanDriver
             // 
@@ -216,7 +214,7 @@ namespace YieldFlo.Forms
             this.lblCanPort.Name = "lblCanPort";
             this.lblCanPort.Size = new System.Drawing.Size(267, 26);
             this.lblCanPort.TabIndex = 12;
-            this.lblCanPort.Text = "COM Port";
+            this.lblCanPort.Text = Lang.lgComPort;
             // 
             // cbCanPort
             // 
@@ -251,7 +249,7 @@ namespace YieldFlo.Forms
             this.lblCanStatus.Name = "lblCanStatus";
             this.lblCanStatus.Size = new System.Drawing.Size(400, 18);
             this.lblCanStatus.TabIndex = 20;
-            this.lblCanStatus.Text = "Adapter: --";
+            this.lblCanStatus.Text = Lang.lgAdapterColon + " --";
             //
             // tmrCanStatus
             //
@@ -267,7 +265,7 @@ namespace YieldFlo.Forms
             this.lblResumeJob.Name = "lblResumeJob";
             this.lblResumeJob.Size = new System.Drawing.Size(400, 26);
             this.lblResumeJob.TabIndex = 15;
-            this.lblResumeJob.Text = "Resume Job on Start";
+            this.lblResumeJob.Text = Lang.lgResumeOnStart;
             // 
             // btnResumeOn
             // 
@@ -339,7 +337,7 @@ namespace YieldFlo.Forms
             this.Padding = new System.Windows.Forms.Padding(2);
             this.ShowInTaskbar = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Settings";
+            this.Text = Lang.lgTitleSettings;
             this.TopMost = true;
             this.Load += new System.EventHandler(this.frmMenuSettings_Load);
             this.pnlTitle.ResumeLayout(false);

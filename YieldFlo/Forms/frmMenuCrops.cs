@@ -44,9 +44,9 @@ namespace YieldFlo.Forms
 
         private void frmMenuCrops_Shown(object sender, EventArgs e)
         {
-            KeyboardHelper.Wire(this, txtCropName, "Crop Name");
-            NumpadHelper.Wire(this, numTestWeight,     0,   200, 0, "Test Weight (" + Props.TestWeightUnit + ")");
-            NumpadHelper.Wire(this, numMarketMoisture, 0,    40, 0, "Market Moisture (%)");
+            KeyboardHelper.Wire(this, txtCropName, Lang.lgKbCropName);
+            NumpadHelper.Wire(this, numTestWeight,     0,   200, 0, string.Format(Lang.lgNumTestWeight, Props.TestWeightUnit));
+            NumpadHelper.Wire(this, numMarketMoisture, 0,    40, 0, Lang.lgNumMarketMoisture);
             btnSave.Focus();
         }
 
@@ -79,7 +79,7 @@ namespace YieldFlo.Forms
             _crops = Core.Database.Crops.GetAll();
             lbCrops.Items.Clear();
             foreach (var c in _crops)
-                lbCrops.Items.Add($"{c.name}  –  {c.category}  –  {Props.DisplayTestWeight(c.testWeight):F0} {Props.TestWeightUnit}");
+                lbCrops.Items.Add($"{c.name}  –  {LangCodes.CropCategory(c.category)}  –  {Props.DisplayTestWeight(c.testWeight):F0} {Props.TestWeightUnit}");
         }
 
         private void ClearEdit()
@@ -101,7 +101,7 @@ namespace YieldFlo.Forms
             _editingId = c.id;
             _editingMoistureOffset = c.moistureOffset;
             txtCropName.Text = c.name;
-            cboCropCategory.SelectedIndex = cboCropCategory.Items.IndexOf(c.category);
+            cboCropCategory.SelectedIndex = LangCodes.IndexOfCode(cboCropCategory, c.category);
             if (cboCropCategory.SelectedIndex < 0) cboCropCategory.SelectedIndex = 0;
             numTestWeight.Value     = (decimal)System.Math.Max((double)numTestWeight.Minimum,
                                         System.Math.Min((double)numTestWeight.Maximum, Props.DisplayTestWeight(c.testWeight)));
@@ -115,7 +115,7 @@ namespace YieldFlo.Forms
         {
             string name = txtCropName.Text.Trim();
             if (string.IsNullOrEmpty(name)) { Props.ShowMessage(Lang.lgEnterCropName, "", 2000, true); return; }
-            string cat = cboCropCategory.SelectedItem?.ToString() ?? "Cereal";
+            string cat = LangCodes.SelectedCode(cboCropCategory, "Cereal");
             double tw  = Props.TestWeightToLbBu((double)numTestWeight.Value);   // store internally as lb/bu
             if (tw <= 0) { Props.ShowMessage(Lang.lgTestWeightRequired, "", 2000, true); return; }
             double mm  = (double)numMarketMoisture.Value;

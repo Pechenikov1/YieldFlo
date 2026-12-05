@@ -84,9 +84,9 @@
   <data name="lgField" xml:space="preserve"><value>Поле:</value></data>
   <data name="lgOffset" xml:space="preserve"><value>Отместване:</value></data>
   <data name="lgScale" xml:space="preserve"><value>Скала:</value></data>
-  <data name="lgAppReads" xml:space="preserve"><value>Приложението отчита:</value></data>
-  <data name="lgMeter" xml:space="preserve"><value>Измерване:</value></data>
-  <data name="lgApplyCal" xml:space="preserve"><value>Приложи калибровка</value></data>
+  <data name="lgAppReads" xml:space="preserve"><value>Програма:</value></data>
+  <data name="lgMeter" xml:space="preserve"><value>Уред:</value></data>
+  <data name="lgApplyCal" xml:space="preserve"><value>Приложи</value></data>
   <data name="lgLanguage" xml:space="preserve"><value>Език</value></data>
   <data name="lgRestart" xml:space="preserve"><value>Запази &amp;&amp; Рестартирай</value></data>
   <data name="lgLangNote" xml:space="preserve"><value>Избор на език. Приложението ще се рестартира.</value></data>
@@ -111,7 +111,7 @@
   <data name="lgMoisture" xml:space="preserve"><value>ВЛАЖНОСТ</value></data>
   <data name="lgSpeed" xml:space="preserve"><value>СКОРОСТ</value></data>
   <data name="lgSensors" xml:space="preserve"><value>Сензори:</value></data>
-  <data name="lgElevFlow" xml:space="preserve"><value>Поток на елеватора</value></data>
+  <data name="lgElevFlow" xml:space="preserve"><value>Елеватор</value></data>
   <data name="lgMoistureLabel" xml:space="preserve"><value>Влажност</value></data>
   <data name="lgGPS" xml:space="preserve"><value>GPS</value></data>
   <data name="lgModule" xml:space="preserve"><value>Модул</value></data>
@@ -146,19 +146,19 @@
   <data name="lgSettingsSaved" xml:space="preserve"><value>Настройките са запазени.</value></data>
 
   <!-- ── Yield Cal form ─────────────────────────────────────────────────── -->
-  <data name="lgProcessingDelay" xml:space="preserve"><value>Закъснение при обработка:</value></data>
+  <data name="lgProcessingDelay" xml:space="preserve"><value>Закъснение:</value></data>
   <data name="lgSeconds" xml:space="preserve"><value>секунди</value></data>
-  <data name="lgSensorBaseline" xml:space="preserve"><value>Базово ниво на сензора:</value></data>
+  <data name="lgSensorBaseline" xml:space="preserve"><value>Базово ниво:</value></data>
   <data name="lgBaselineNote" xml:space="preserve"><value>коефициент на запушване без зърно (0–1)</value></data>
-  <data name="lgSetBaseline" xml:space="preserve"><value>Задай базово ниво</value></data>
+  <data name="lgSetBaseline" xml:space="preserve"><value>Задай база</value></data>
   <data name="lgNoise" xml:space="preserve"><value>Шум</value></data>
   <data name="lgPaddles" xml:space="preserve"><value>Лопатки</value></data>
   <data name="lgLastSaved" xml:space="preserve"><value>Последно запазено:</value></data>
   <data name="lgBaselineNoModule" xml:space="preserve"><value>Модулът не е свързан.</value></data>
-  <data name="lgYieldFactor" xml:space="preserve"><value>Коефициент на добива:</value></data>
+  <data name="lgYieldFactor" xml:space="preserve"><value>Коеф. на добива:</value></data>
   <data name="lgFactorNote" xml:space="preserve"><value>калибровъчен множител — увеличете, за да повишите отчитането на добива</value></data>
   <data name="lgCalibrationRun" xml:space="preserve"><value>─── Калибровъчен цикъл ─────────────────────────</value></data>
-  <data name="lgStartRun" xml:space="preserve"><value>Стартирай цикъл</value></data>
+  <data name="lgStartRun" xml:space="preserve"><value>Старт цикъл</value></data>
   <data name="lgStopRun" xml:space="preserve"><value>Спри цикъл</value></data>
   <data name="lgMeasuredBlank" xml:space="preserve"><value>Измерено: —</value></data>
   <data name="lgActualWeight" xml:space="preserve"><value>Реално тегло:</value></data>
@@ -187,12 +187,12 @@
   <data name="lgSaved" xml:space="preserve"><value>Запазено.</value></data>
 
   <!-- ── Jobs form ──────────────────────────────────────────────────────── -->
-  <data name="lgJobName" xml:space="preserve"><value>Име на задачата:</value></data>
+  <data name="lgJobName" xml:space="preserve"><value>Задача:</value></data>
   <data name="lgNotes" xml:space="preserve"><value>Бележки:</value></data>
   <data name="lgColJobName" xml:space="preserve"><value>Име на задачата</value></data>
   <data name="lgColStatus" xml:space="preserve"><value>Статус</value></data>
   <data name="lgColDate" xml:space="preserve"><value>Дата</value></data>
-  <data name="lgColAcres" xml:space="preserve"><value>Хектари</value></data>
+  <data name="lgColAcres" xml:space="preserve"><value>Площ</value></data>
   <data name="lgColField" xml:space="preserve"><value>Поле</value></data>
   <data name="lgSelectCropFirst" xml:space="preserve"><value>Първо изберете култура.</value></data>
   <data name="lgSelectHeaderFirst" xml:space="preserve"><value>Първо изберете хедер.</value></data>
@@ -206,17 +206,17 @@
 
   <!-- ── Crops form ─────────────────────────────────────────────────────── -->
   <data name="lgCategoryLabel" xml:space="preserve"><value>Категория:</value></data>
-  <data name="lgTestWeight" xml:space="preserve"><value>Тестово тегло:</value></data>
+  <data name="lgTestWeight" xml:space="preserve"><value>Хектол. тегло:</value></data>
   <data name="lgMktMoisture" xml:space="preserve"><value>Пазарна влажност:</value></data>
   <data name="lgEnterCropName" xml:space="preserve"><value>Въведете име на културата.</value></data>
   <data name="lgMustHaveOneCrop" xml:space="preserve"><value>Трябва да има поне една култура.</value></data>
   <data name="lgDeleteCropPrompt" xml:space="preserve"><value>Да се изтрие ли тази култура?</value></data>
-  <data name="lgTestWeightRequired" xml:space="preserve"><value>Въведете тестово тегло, по-голямо от нула.</value></data>
+  <data name="lgTestWeightRequired" xml:space="preserve"><value>Въведете хектолитрово тегло, по-голямо от нула.</value></data>
 
   <!-- ── Headers form ───────────────────────────────────────────────────── -->
   <data name="lgType" xml:space="preserve"><value>Тип:</value></data>
   <data name="lgWidth" xml:space="preserve"><value>Ширина:</value></data>
-  <data name="lgHeaderOffset" xml:space="preserve"><value>Пред точката на въртене:</value></data>
+  <data name="lgHeaderOffset" xml:space="preserve"><value>Пред т. на въртене:</value></data>
   <data name="lgEnterHeaderName" xml:space="preserve"><value>Въведете име на хедера.</value></data>
   <data name="lgMustHaveOneHeader" xml:space="preserve"><value>Трябва да има поне един хедер.</value></data>
   <data name="lgDeleteHeaderPrompt" xml:space="preserve"><value>Да се изтрие ли този хедер?</value></data>
@@ -250,5 +250,83 @@
   <data name="lgLow" xml:space="preserve"><value>Нисък</value></data>
   <data name="lgHigh" xml:space="preserve"><value>Висок</value></data>
   <data name="lgNoJobs" xml:space="preserve"><value>Няма задачи</value></data>
+
+  <!-- ── Added in Bulgarian branch: texts that were hard-coded in the forms ── -->
+  <!-- Common -->
+  <data name="lgConfirm" xml:space="preserve"><value>Потвърждение</value></data>
+  <data name="lgInfo" xml:space="preserve"><value>Информация</value></data>
+  <data name="lgEnterValue" xml:space="preserve"><value>Въведете стойност</value></data>
+  <data name="lgEnterText" xml:space="preserve"><value>Въведете текст</value></data>
+  <data name="lgMinMax" xml:space="preserve"><value>Мин: {0}   Макс: {1}</value></data>
+  <data name="lgCsvFilter" xml:space="preserve"><value>CSV файлове (*.csv)|*.csv</value></data>
+  <data name="lgPngFilter" xml:space="preserve"><value>PNG изображение (*.png)|*.png</value></data>
+  <data name="lgPdfFilter" xml:space="preserve"><value>PDF документ (*.pdf)|*.pdf</value></data>
+  <data name="lgXpsFilter" xml:space="preserve"><value>XPS документ (*.xps)|*.xps</value></data>
+  <data name="lgPerHour" xml:space="preserve"><value>/ч</value></data>
+  <!-- Startup -->
+  <data name="lgModuleUdpFailed" xml:space="preserve"><value>UDP връзката с модула не можа да стартира.</value></data>
+  <data name="lgAogUdpFailed" xml:space="preserve"><value>UDP връзката с AgOpenGPS не можа да стартира.</value></data>
+  <data name="lgCouldNotStart" xml:space="preserve"><value>Програмата не може да стартира: </value></data>
+  <data name="lgFatalError" xml:space="preserve"><value>Фатална грешка</value></data>
+  <data name="lgConfirmExit" xml:space="preserve"><value>Наистина ли искате да излезете?</value></data>
+  <data name="lgCanFailed" xml:space="preserve"><value>CAN връзката не можа да стартира. Проверете драйвера и COM порта.</value></data>
+  <!-- Default data -->
+  <data name="lgDefaultProfile" xml:space="preserve"><value>По подразбиране</value></data>
+  <data name="lgDefaultCombine" xml:space="preserve"><value>Комбайн 1</value></data>
+  <data name="lgDefaultHeader" xml:space="preserve"><value>Хедер 9 м (лентов)</value></data>
+  <data name="lgCropWheat" xml:space="preserve"><value>Пшеница</value></data>
+  <data name="lgCropCanola" xml:space="preserve"><value>Рапица</value></data>
+  <data name="lgCropCorn" xml:space="preserve"><value>Царевица</value></data>
+  <data name="lgCropBarley" xml:space="preserve"><value>Ечемик</value></data>
+  <!-- Codes -->
+  <data name="lgCatCereal" xml:space="preserve"><value>Житни</value></data>
+  <data name="lgCatOilSeed" xml:space="preserve"><value>Маслодайни</value></data>
+  <data name="lgCatCorn" xml:space="preserve"><value>Царевица</value></data>
+  <data name="lgCatPulse" xml:space="preserve"><value>Бобови</value></data>
+  <data name="lgCatOther" xml:space="preserve"><value>Други</value></data>
+  <data name="lgHdrDraper" xml:space="preserve"><value>Лентов</value></data>
+  <data name="lgHdrAuger" xml:space="preserve"><value>Шнеков</value></data>
+  <data name="lgHdrCorn" xml:space="preserve"><value>Царевичен</value></data>
+  <data name="lgStatusNew" xml:space="preserve"><value>Нова</value></data>
+  <data name="lgStatusActive" xml:space="preserve"><value>Активна</value></data>
+  <data name="lgStatusComplete" xml:space="preserve"><value>Завършена</value></data>
+  <!-- Main -->
+  <data name="lgActiveJob" xml:space="preserve"><value>Активна задача</value></data>
+  <!-- Settings -->
+  <data name="lgAdapterColon" xml:space="preserve"><value>Адаптер:</value></data>
+  <data name="lgConnected" xml:space="preserve"><value>Свързан</value></data>
+  <data name="lgNotConnected" xml:space="preserve"><value>Не е свързан</value></data>
+  <data name="lgCommChangedRestart" xml:space="preserve"><value>Настройките за комуникация са променени. Да се рестартира ли сега, за да влязат в сила?</value></data>
+  <data name="lgRestartRequired" xml:space="preserve"><value>Нужен е рестарт</value></data>
+  <!-- Yield Calibration -->
+  <data name="lgCalibrationHint" xml:space="preserve"><value>Съвет: оставете елеватора да работи празен няколко секунди, след това натиснете „Задай база“ (5 сек. измерване).</value></data>
+  <data name="lgCalibrationRunShort" xml:space="preserve"><value>─── Калибровъчен цикъл ───</value></data>
+  <data name="lgNumProcessingDelay" xml:space="preserve"><value>Закъснение при обработка (сек.)</value></data>
+  <data name="lgNumSensorBaseline" xml:space="preserve"><value>Базово ниво на сензора</value></data>
+  <data name="lgNumYieldFactor" xml:space="preserve"><value>Коефициент на добива</value></data>
+  <data name="lgNumActualWeight" xml:space="preserve"><value>Реално тегло</value></data>
+  <!-- Moisture Calibration -->
+  <data name="lgNumMeterReading" xml:space="preserve"><value>Показание на влагомера (%)</value></data>
+  <data name="lgNumMoistOffset" xml:space="preserve"><value>Отместване на влажността (%)</value></data>
+  <data name="lgNumMoistScale" xml:space="preserve"><value>Скала (%/импулс)</value></data>
+  <data name="lgNumMeterTemp" xml:space="preserve"><value>Термометър (°C)</value></data>
+  <data name="lgNumTempOffset" xml:space="preserve"><value>Отместване на температурата (°C)</value></data>
+  <data name="lgNumTempScale" xml:space="preserve"><value>Скала (°C/импулс)</value></data>
+  <!-- Edit forms -->
+  <data name="lgKbCropName" xml:space="preserve"><value>Име на културата</value></data>
+  <data name="lgNumTestWeight" xml:space="preserve"><value>Хектолитрово тегло ({0})</value></data>
+  <data name="lgNumMarketMoisture" xml:space="preserve"><value>Пазарна влажност (%)</value></data>
+  <data name="lgKbFieldName" xml:space="preserve"><value>Име на полето</value></data>
+  <data name="lgKbHeaderName" xml:space="preserve"><value>Име на хедера</value></data>
+  <data name="lgNumHeaderWidth" xml:space="preserve"><value>Ширина на хедера ({0})</value></data>
+  <data name="lgNumAheadOfPivot" xml:space="preserve"><value>Пред точката на въртене ({0})</value></data>
+  <data name="lgKbJobName" xml:space="preserve"><value>Име на задачата</value></data>
+  <data name="lgKbNotes" xml:space="preserve"><value>Бележки</value></data>
+  <data name="lgJobNamePrefix" xml:space="preserve"><value>Задача </value></data>
+  <data name="lgKbProfileName" xml:space="preserve"><value>Име на профила</value></data>
+  <data name="lgKbCombineId" xml:space="preserve"><value>ID на комбайна</value></data>
+  <!-- Job Report -->
+  <data name="lgJobColon" xml:space="preserve"><value>Задача:</value></data>
+  <data name="lgDateColon" xml:space="preserve"><value>Дата:</value></data>
 
 </root>

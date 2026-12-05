@@ -4,6 +4,7 @@ using YieldFlo.Communication;
 using YieldFlo.Communication.Can;
 using YieldFlo.Database;
 using YieldFlo.Forms;
+using YieldFlo.Language;
 
 namespace YieldFlo.Classes
 {
@@ -100,11 +101,11 @@ namespace YieldFlo.Classes
 
                 UDPmodule.Start();
                 if (!UDPmodule.IsRunning)
-                    Props.ShowMessage("Module UDP failed to start.", "", 3000, true);
+                    Props.ShowMessage(Lang.lgModuleUdpFailed, "", 3000, true);
 
                 UDPaog.Start();
                 if (!UDPaog.IsRunning)
-                    Props.ShowMessage("AOG UDP failed to start.", "", 3000, true);
+                    Props.ShowMessage(Lang.lgAogUdpFailed, "", 3000, true);
 
                 // CAN (only if configured)
                 if (Props.CanEnabled)
@@ -121,7 +122,7 @@ namespace YieldFlo.Classes
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Could not start: " + ex.Message, "Fatal Error",
+                MessageBox.Show(Lang.lgCouldNotStart + ex.Message, Lang.lgFatalError,
                     MessageBoxButtons.OK, MessageBoxIcon.Error);
                 Application.Exit();
             }
@@ -155,7 +156,7 @@ namespace YieldFlo.Classes
         {
             if (ModuleConnected)
             {
-                var answer = MessageBox.Show("Confirm Exit?", "Exit",
+                var answer = MessageBox.Show(Lang.lgConfirmExit, Lang.lgExit,
                     MessageBoxButtons.YesNo, MessageBoxIcon.Question);
                 if (answer != DialogResult.Yes) return;
             }
@@ -233,18 +234,18 @@ namespace YieldFlo.Classes
             try
             {
                 if (Database.Profiles.GetAll().Count == 0)
-                    Database.Profiles.Create("Default", "Combine 1");
+                    Database.Profiles.Create(Lang.lgDefaultProfile, Lang.lgDefaultCombine);
 
                 if (Database.Crops.GetAll().Count == 0)
                 {
-                    Database.Crops.Create("Wheat",  "Cereal",  60.0, 14.0, 14.0);
-                    Database.Crops.Create("Canola", "OilSeed", 50.0, 10.0, 10.0);
-                    Database.Crops.Create("Corn",   "Corn",    56.0, 15.5, 15.5);
-                    Database.Crops.Create("Barley", "Cereal",  48.0, 14.0, 14.0);
+                    Database.Crops.Create(Lang.lgCropWheat,  "Cereal",  60.0, 14.0, 14.0);
+                    Database.Crops.Create(Lang.lgCropCanola, "OilSeed", 50.0, 10.0, 10.0);
+                    Database.Crops.Create(Lang.lgCropCorn,   "Corn",    56.0, 15.5, 15.5);
+                    Database.Crops.Create(Lang.lgCropBarley, "Cereal",  48.0, 14.0, 14.0);
                 }
 
                 if (Database.Headers.GetAll().Count == 0)
-                    Database.Headers.Create("30ft Draper", "Draper", 9.144);
+                    Database.Headers.Create(Lang.lgDefaultHeader, "Draper", 9.144);
 
                 // Set active to first available so yield calc has reasonable defaults
                 var profiles = Database.Profiles.GetAll();
@@ -303,7 +304,7 @@ namespace YieldFlo.Classes
                 bool ok = CanModule.Start(Props.CurrentCanDriver, Props.CanPort);
                 Props.CanEnabled = ok;
                 if (!ok)
-                    Props.ShowMessage("CAN failed to start. Check driver and COM port.", "", 5000, true);
+                    Props.ShowMessage(Lang.lgCanFailed, "", 5000, true);
                 return ok ? 1 : 2;
             }
             else

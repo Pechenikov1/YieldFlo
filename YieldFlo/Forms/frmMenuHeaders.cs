@@ -44,12 +44,12 @@ namespace YieldFlo.Forms
 
         private void frmMenuHeaders_Shown(object sender, EventArgs e)
         {
-            KeyboardHelper.Wire(this, txtHeaderName, "Header Name");
+            KeyboardHelper.Wire(this, txtHeaderName, Lang.lgKbHeaderName);
             string unit = Props.IsMetric ? "m" : "ft";
             NumpadHelper.Wire(this, numWidth, (double)numWidth.Minimum, (double)numWidth.Maximum,
-                              1, $"Header Width ({unit})");
+                              1, string.Format(Lang.lgNumHeaderWidth, unit));
             NumpadHelper.Wire(this, numOffset, (double)numOffset.Minimum, (double)numOffset.Maximum,
-                              1, $"Ahead of Pivot ({unit})");
+                              1, string.Format(Lang.lgNumAheadOfPivot, unit));
             btnSave.Focus();
         }
 
@@ -130,7 +130,7 @@ namespace YieldFlo.Forms
             foreach (var h in _headers)
             {
                 double display = Props.IsMetric ? h.widthM : h.widthM * 3.28084;
-                lbHeaders.Items.Add($"{h.name}  –  {h.type}  –  {display.ToString(fmt)} {unit}");
+                lbHeaders.Items.Add($"{h.name}  –  {LangCodes.HeaderType(h.type)}  –  {display.ToString(fmt)} {unit}");
             }
         }
 
@@ -153,7 +153,7 @@ namespace YieldFlo.Forms
             var h = _headers[idx];
             _editingId = h.id;
             txtHeaderName.Text = h.name;
-            cboHeaderType.SelectedIndex = cboHeaderType.Items.IndexOf(h.type);
+            cboHeaderType.SelectedIndex = LangCodes.IndexOfCode(cboHeaderType, h.type);
             if (cboHeaderType.SelectedIndex < 0) cboHeaderType.SelectedIndex = 0;
             decimal disp = MetresToDisplay(h.widthM);
             numWidth.Value = System.Math.Max(numWidth.Minimum, System.Math.Min(numWidth.Maximum, disp));
@@ -167,7 +167,7 @@ namespace YieldFlo.Forms
         {
             string name = txtHeaderName.Text.Trim();
             if (string.IsNullOrEmpty(name)) { Props.ShowMessage(Lang.lgEnterHeaderName, "", 2000, true); return; }
-            string type   = cboHeaderType.SelectedItem?.ToString() ?? "Draper";
+            string type   = LangCodes.SelectedCode(cboHeaderType, "Draper");
             double width  = DisplayToMetres(numWidth.Value);
             double offset = DisplayToMetres(numOffset.Value);
 

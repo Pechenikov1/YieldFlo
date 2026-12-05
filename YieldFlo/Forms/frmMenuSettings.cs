@@ -134,7 +134,7 @@ namespace YieldFlo.Forms
             if (!lblCanStatus.Visible) return;
 
             bool connected = Core.CanModule.AdapterConnected;
-            lblCanStatus.Text = "Adapter: " + (connected ? "Connected" : "Not Connected");
+            lblCanStatus.Text = Lang.lgAdapterColon + " " + (connected ? Lang.lgConnected : Lang.lgNotConnected);
             lblCanStatus.ForeColor = connected ? OkabeIto.BluishGreen : OkabeIto.Vermillion;
         }
 
@@ -208,8 +208,8 @@ namespace YieldFlo.Forms
             if (commChanged)
             {
                 var result = MessageBox.Show(
-                    "Comm settings changed. Restart now to apply?",
-                    "Restart Required",
+                    Lang.lgCommChangedRestart,
+                    Lang.lgRestartRequired,
                     MessageBoxButtons.YesNo,
                     MessageBoxIcon.Question);
 

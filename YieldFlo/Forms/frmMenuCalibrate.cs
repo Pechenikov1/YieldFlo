@@ -371,10 +371,10 @@ namespace YieldFlo.Forms
 
         private void frmMenuCalibrate_Shown(object sender, EventArgs e)
         {
-            NumpadHelper.Wire(this, numDelay,    0,      60,     0, "Processing Delay (s)");
-            NumpadHelper.Wire(this, numBaseline, 0,      0.99,   3, "Sensor Baseline");
-            NumpadHelper.Wire(this, numFactor,   0.01,   100,    2, "Yield Factor");
-            NumpadHelper.WireClickOnly(this, numActualWeight, 0, 999999, 1, "Actual Weight");
+            NumpadHelper.Wire(this, numDelay,    0,      60,     0, Lang.lgNumProcessingDelay);
+            NumpadHelper.Wire(this, numBaseline, 0,      0.99,   3, Lang.lgNumSensorBaseline);
+            NumpadHelper.Wire(this, numFactor,   0.01,   100,    2, Lang.lgNumYieldFactor);
+            NumpadHelper.WireClickOnly(this, numActualWeight, 0, 999999, 1, Lang.lgNumActualWeight);
             btnSaveCal.Focus();
         }
 

@@ -120,7 +120,7 @@ namespace YieldFlo.Forms
             this.ShowInTaskbar = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Name = "frmMenuLanguage";
-            this.Text = "Language";
+            this.Text = Lang.lgTitleLanguage;
             this.Controls.Add(this.pnlContent);
             this.Controls.Add(this.pnlTitle);
             this.Load += new System.EventHandler(this.frmMenuLanguage_Load);
