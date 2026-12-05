@@ -12,6 +12,10 @@ with compile-time settings, see `Modules/STM32F1`.)
 
 ## Web portal
 
+> **Bulgarian branch:** the portal pages (`PgMain.ino`, `PgUpdate.ino`, `src/ESP2SOTA_RC/index_html.h`)
+> are translated to Bulgarian in this fork's `Bulgarian` branch, and the prebuilt
+> `YieldFlo_ESP32.ino.bin` is built from it (esp32 core 3.3.7, DOIT ESP32 DEVKIT V1).
+
 The module always runs a WiFi access point, even in CAN mode:
 
 - AP name: `YieldFlo_ESP32_<8 hex digits of the MAC>`; open network unless an

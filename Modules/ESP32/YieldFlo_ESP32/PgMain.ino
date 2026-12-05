@@ -11,11 +11,11 @@ String GetPageMain()
     if (dy < 10) fwVer += "0";
     fwVer += String(dy);
 
-    String st = "<HTML>";
+    String st = "<HTML lang='bg'>";
     st += "<head>";
     st += "<META content='text/html; charset=utf-8' http-equiv=Content-Type>";
     st += "<meta name='viewport' content='width=device-width, initial-scale=1.0'>";
-    st += "<title>YieldFlo Module</title>";
+    st += "<title>Модул YieldFlo</title>";
     st += "<style>";
     st += "html { font-family: Helvetica, Arial, sans-serif; display:inline-block; margin:0 auto; text-align:center; }";
     st += "body { margin-top:50px; background-color:wheat; }";
@@ -56,16 +56,16 @@ String GetPageMain()
     st += "</style>";
     st += "</head>";
     st += "<BODY>";
-    st += "<h1>YieldFlo Module</h1>";
+    st += "<h1>Модул YieldFlo</h1>";
     st += "<p class='status'>" + fwVer + "</p>";
 
     st += "<form id=FORM1 method=post action='/'>";
     st += "<table class='center'>";
 
     // Comm mode
-    st += "<tr><td colspan='2' style='text-align:center; padding:0;'><h1 class='subhead'>Communication</h1></td></tr>";
+    st += "<tr><td colspan='2' style='text-align:center; padding:0;'><h1 class='subhead'>Комуникация</h1></td></tr>";
     st += "<tr>";
-    st += "  <td class='label-col'>Mode</td>";
+    st += "  <td class='label-col'>Режим</td>";
     st += "  <td class='input-col'><div class='control-width'><div class='radio-row'>";
     st += "    <label><input class='styled' type='radio' name='commmode' value='wifi'" + String(MDL.CommMode == CommModeWifi ? " checked" : "") + "> WiFi</label>";
     st += "    <label><input class='styled' type='radio' name='commmode' value='can'"  + String(MDL.CommMode == CommModeCan  ? " checked" : "") + "> CAN</label>";
@@ -76,19 +76,19 @@ String GetPageMain()
     // Ethernet settings
     String ethSubnet = String(MDL.EthIP0) + "." + String(MDL.EthIP1) + "." + String(MDL.EthIP2);
     st += "<tr>";
-    st += "  <td class='label-col'>Ethernet subnet</td>";
+    st += "  <td class='label-col'>Ethernet подмрежа</td>";
     st += "  <td class='input-col'><div class='control-width'><input class='InputCell' name='ethsubnet' value='" + ethSubnet + "'></div></td>";
     st += "</tr>";
-    st += "<tr><td colspan='2'><div class='control-width'><div class='hint'>Module IP: " + ethSubnet + "." + String(50 + MDL.ID) + " — the PC's wired adapter must be on the same subnet.</div></div></td></tr>";
+    st += "<tr><td colspan='2'><div class='control-width'><div class='hint'>IP на модула: " + ethSubnet + "." + String(50 + MDL.ID) + " — кабелният мрежов адаптер на компютъра трябва да е в същата подмрежа.</div></div></td></tr>";
     if (MDL.CommMode == CommModeEth)
     {
         st += "<tr><td colspan='2' style='text-align:center;'>";
         if (!EthChipFound)
-            st += "<div class='status'>Ethernet hardware (W5500) not found</div>";
+            st += "<div class='status'>Ethernet платката (W5500) не е открита</div>";
         else if (Ethernet.linkStatus() == LinkON)
-            st += "<div class='status'>Ethernet connected (" + Ethernet.localIP().toString() + ")</div>";
+            st += "<div class='status'>Ethernet е свързан (" + Ethernet.localIP().toString() + ")</div>";
         else
-            st += "<div class='status'>Ethernet cable not connected</div>";
+            st += "<div class='status'>Ethernet кабелът не е свързан</div>";
         st += "</td></tr>";
     }
 
@@ -96,64 +96,64 @@ String GetPageMain()
     st += "<tr><td colspan='2'><hr></td></tr>";
 
     // Optical sensor signal mode
-    st += "<tr><td colspan='2' style='text-align:center; padding:0;'><h1 class='subhead'>Optical Sensor</h1></td></tr>";
+    st += "<tr><td colspan='2' style='text-align:center; padding:0;'><h1 class='subhead'>Оптичен сензор</h1></td></tr>";
     st += "<tr>";
-    st += "  <td class='label-col'>Signals</td>";
+    st += "  <td class='label-col'>Сигнали</td>";
     st += "  <td class='input-col'><div class='control-width'><div class='radio-row'>";
-    st += "    <label><input class='styled' type='radio' name='sensormode' value='both'" + String(MDL.UseCompSignal ? " checked" : "") + "> Main + Comp</label>";
-    st += "    <label><input class='styled' type='radio' name='sensormode' value='main'" + String(MDL.UseCompSignal ? "" : " checked") + "> Main only</label>";
+    st += "    <label><input class='styled' type='radio' name='sensormode' value='both'" + String(MDL.UseCompSignal ? " checked" : "") + "> Основен + Компл.</label>";
+    st += "    <label><input class='styled' type='radio' name='sensormode' value='main'" + String(MDL.UseCompSignal ? "" : " checked") + "> Само основен</label>";
     st += "  </div></div></td>";
     st += "</tr>";
-    st += "<tr><td colspan='2'><div class='control-width'><div class='hint'>Main only: complementary wire not connected, noise rejection disabled.</div></div></td></tr>";
+    st += "<tr><td colspan='2'><div class='control-width'><div class='hint'>Само основен: комплементарният проводник не е свързан, филтърът срещу смущения е изключен.</div></div></td></tr>";
     st += "<tr>";
-    st += "  <td class='label-col'>Polarity</td>";
+    st += "  <td class='label-col'>Поляритет</td>";
     st += "  <td class='input-col'><div class='control-width'><div class='radio-row'>";
     st += "    <label><input class='styled' type='radio' name='polarity' value='pnp'" + String(MDL.InvertSensor ? "" : " checked") + "> PNP</label>";
     st += "    <label><input class='styled' type='radio' name='polarity' value='npn'" + String(MDL.InvertSensor ? " checked" : "") + "> NPN</label>";
     st += "  </div></div></td>";
     st += "</tr>";
-    st += "<tr><td colspan='2'><div class='control-width'><div class='hint'>PNP (FarmTrx): output HIGH with beam clear. NPN: inverted — select NPN if flow reads high with no grain.</div></div></td></tr>";
+    st += "<tr><td colspan='2'><div class='control-width'><div class='hint'>PNP (FarmTrx): изходът е HIGH при свободен лъч. NPN: обърната логика — изберете NPN, ако потокът е висок без зърно.</div></div></td></tr>";
 
     // Divider
     st += "<tr><td colspan='2'><hr></td></tr>";
 
     // WiFi station settings
-    st += "<tr><td colspan='2' style='text-align:center; padding:0;'><h1 class='subhead'>WiFi Network</h1></td></tr>";
+    st += "<tr><td colspan='2' style='text-align:center; padding:0;'><h1 class='subhead'>WiFi мрежа</h1></td></tr>";
     st += "<tr>";
-    st += "  <td class='label-col'>Network</td>";
+    st += "  <td class='label-col'>Мрежа</td>";
     st += "  <td class='input-col'><div class='control-width'><input class='InputCell' name='prop1' value='" + String(MDL.SSID) + "'></div></td>";
     st += "</tr>";
     st += "<tr>";
-    st += "  <td class='label-col'>Password</td>";
+    st += "  <td class='label-col'>Парола</td>";
     st += "  <td class='input-col'><div class='control-width'><input class='InputCell' name='prop2' value='" + String(MDL.Password) + "'></div></td>";
     st += "</tr>";
     st += "<tr>";
-    st += "  <td class='label-col'>Use this Network</td>";
+    st += "  <td class='label-col'>Използвай тази мрежа</td>";
     st += "  <td class='input-col'><div class='control-width'><div class='checkbox-row'>";
     st += "    <input class='styled' type='checkbox' name='connect' value='1'" + String(MDL.WifiModeUseStation ? " checked" : "") + ">";
     st += "  </div></div></td>";
     st += "</tr>";
     st += "<tr><td colspan='2' style='text-align:center;'>";
     if (WiFi.isConnected())
-        st += "<div class='status'>Connected to " + String(MDL.SSID) + " (" + WiFi.localIP().toString() + ")</div>";
+        st += "<div class='status'>Свързан към " + String(MDL.SSID) + " (" + WiFi.localIP().toString() + ")</div>";
     else
-        st += "<div class='status'>Not connected to network</div>";
+        st += "<div class='status'>Няма връзка с мрежата</div>";
     st += "</td></tr>";
 
     // Divider
     st += "<tr><td colspan='2'><hr></td></tr>";
 
     // AP / Hotspot password
-    st += "<tr><td colspan='2' style='text-align:center; padding:0;'><h1 class='subhead'>Hotspot</h1></td></tr>";
+    st += "<tr><td colspan='2' style='text-align:center; padding:0;'><h1 class='subhead'>Точка за достъп</h1></td></tr>";
     st += "<tr>";
-    st += "  <td class='label-col'>Password</td>";
+    st += "  <td class='label-col'>Парола</td>";
     st += "  <td class='input-col'><div class='control-width'><input class='InputCell' name='prop3' value='" + String(MDL.APpassword) + "'></div></td>";
     st += "</tr>";
-    st += "<tr><td colspan='2'><div class='control-width'><div class='hint'>Module access point. Use 8–10 characters. Leave empty for an open hotspot.</div></div></td></tr>";
+    st += "<tr><td colspan='2'><div class='control-width'><div class='hint'>Точка за достъп на модула. Използвайте 8–10 знака. Оставете празно за отворена мрежа.</div></div></td></tr>";
 
     st += "</table>";
-    st += "<p><div class='control-width'><input class='button-72' type='submit' value='Save / Restart'></div></p>";
-    st += "<p><a href='/update'>Update Firmware</a></p>";
+    st += "<p><div class='control-width'><input class='button-72' type='submit' value='Запази / Рестартирай'></div></p>";
+    st += "<p><a href='/update'>Обновяване на фърмуера</a></p>";
     st += "</form>";
     st += "</BODY></HTML>";
 
