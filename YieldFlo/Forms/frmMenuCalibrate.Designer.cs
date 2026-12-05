@@ -337,7 +337,7 @@ namespace YieldFlo.Forms
             this.lblCalMeasured.Name = "lblCalMeasured";
             this.lblCalMeasured.Size = new System.Drawing.Size(91, 18);
             this.lblCalMeasured.TabIndex = 16;
-            this.lblCalMeasured.Text = "Measured: —";
+            this.lblCalMeasured.Text = Lang.lgMeasuredBlank;
             // 
             // lblActualWeight
             // 

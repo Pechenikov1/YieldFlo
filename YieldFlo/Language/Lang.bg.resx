@@ -82,9 +82,9 @@
   <data name="lgHeader" xml:space="preserve"><value>Хедер:</value></data>
   <data name="lgProfile" xml:space="preserve"><value>Профил:</value></data>
   <data name="lgField" xml:space="preserve"><value>Поле:</value></data>
-  <data name="lgOffset" xml:space="preserve"><value>Отместване:</value></data>
+  <data name="lgOffset" xml:space="preserve"><value>Отмест.:</value></data>
   <data name="lgScale" xml:space="preserve"><value>Скала:</value></data>
-  <data name="lgAppReads" xml:space="preserve"><value>Програма:</value></data>
+  <data name="lgAppReads" xml:space="preserve"><value>Отчет:</value></data>
   <data name="lgMeter" xml:space="preserve"><value>Уред:</value></data>
   <data name="lgApplyCal" xml:space="preserve"><value>Приложи</value></data>
   <data name="lgLanguage" xml:space="preserve"><value>Език</value></data>
@@ -100,8 +100,8 @@
   <data name="lgTitleProfiles" xml:space="preserve"><value>Профили</value></data>
   <data name="lgTitleFields" xml:space="preserve"><value>Полета</value></data>
   <data name="lgTitleImportFields" xml:space="preserve"><value>Импортирай полета</value></data>
-  <data name="lgTitleYieldCal" xml:space="preserve"><value>Калибровка на добива</value></data>
-  <data name="lgTitleMoistureCal" xml:space="preserve"><value>Калибровка на влажността</value></data>
+  <data name="lgTitleYieldCal" xml:space="preserve"><value>Калибр. добив</value></data>
+  <data name="lgTitleMoistureCal" xml:space="preserve"><value>Калибр. влажност</value></data>
   <data name="lgTitleJobReport" xml:space="preserve"><value>Отчет за задача</value></data>
   <data name="lgTitleYieldMap" xml:space="preserve"><value>Карта на добива</value></data>
   <data name="lgTitleLanguage" xml:space="preserve"><value>Език</value></data>
@@ -111,8 +111,8 @@
   <data name="lgMoisture" xml:space="preserve"><value>ВЛАЖНОСТ</value></data>
   <data name="lgSpeed" xml:space="preserve"><value>СКОРОСТ</value></data>
   <data name="lgSensors" xml:space="preserve"><value>Сензори:</value></data>
-  <data name="lgElevFlow" xml:space="preserve"><value>Елеватор</value></data>
-  <data name="lgMoistureLabel" xml:space="preserve"><value>Влажност</value></data>
+  <data name="lgElevFlow" xml:space="preserve"><value>Поток</value></data>
+  <data name="lgMoistureLabel" xml:space="preserve"><value>Влага</value></data>
   <data name="lgGPS" xml:space="preserve"><value>GPS</value></data>
   <data name="lgModule" xml:space="preserve"><value>Модул</value></data>
   <data name="lgNoActiveJob" xml:space="preserve"><value>Няма активна задача</value></data>
@@ -158,8 +158,8 @@
   <data name="lgYieldFactor" xml:space="preserve"><value>Коеф. на добива:</value></data>
   <data name="lgFactorNote" xml:space="preserve"><value>калибровъчен множител — увеличете, за да повишите отчитането на добива</value></data>
   <data name="lgCalibrationRun" xml:space="preserve"><value>─── Калибровъчен цикъл ─────────────────────────</value></data>
-  <data name="lgStartRun" xml:space="preserve"><value>Старт цикъл</value></data>
-  <data name="lgStopRun" xml:space="preserve"><value>Спри цикъл</value></data>
+  <data name="lgStartRun" xml:space="preserve"><value>Старт</value></data>
+  <data name="lgStopRun" xml:space="preserve"><value>Стоп</value></data>
   <data name="lgMeasuredBlank" xml:space="preserve"><value>Измерено: —</value></data>
   <data name="lgActualWeight" xml:space="preserve"><value>Реално тегло:</value></data>
   <data name="lgCalibrationTip" xml:space="preserve"><value>Съвет: пуснете празен елеватор за 10 сек., за да определите базовото ниво на сензора.</value></data>
