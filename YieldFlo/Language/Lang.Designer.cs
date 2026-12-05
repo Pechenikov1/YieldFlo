@@ -224,6 +224,7 @@ namespace YieldFlo.Language
         internal static string lgPdfFilter              => Get("lgPdfFilter");
         internal static string lgXpsFilter              => Get("lgXpsFilter");
         internal static string lgPerHour                => Get("lgPerHour");
+        internal static string lgPerSecond              => Get("lgPerSecond");
         internal static string lgModuleUdpFailed        => Get("lgModuleUdpFailed");
         internal static string lgAogUdpFailed           => Get("lgAogUdpFailed");
         internal static string lgCouldNotStart          => Get("lgCouldNotStart");

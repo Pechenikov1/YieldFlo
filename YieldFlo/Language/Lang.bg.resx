@@ -263,6 +263,7 @@
   <data name="lgPdfFilter" xml:space="preserve"><value>PDF документ (*.pdf)|*.pdf</value></data>
   <data name="lgXpsFilter" xml:space="preserve"><value>XPS документ (*.xps)|*.xps</value></data>
   <data name="lgPerHour" xml:space="preserve"><value>/ч</value></data>
+  <data name="lgPerSecond" xml:space="preserve"><value>/сек</value></data>
   <!-- Startup -->
   <data name="lgModuleUdpFailed" xml:space="preserve"><value>UDP връзката с модула не можа да стартира.</value></data>
   <data name="lgAogUdpFailed" xml:space="preserve"><value>UDP връзката с AgOpenGPS не можа да стартира.</value></data>

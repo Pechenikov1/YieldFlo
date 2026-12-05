@@ -252,7 +252,7 @@ namespace YieldFlo.Forms
             foreach (int s in _noiseSamples) sum += s;
             int perSec = (int)Math.Round(sum * 5.0 / _noiseSamples.Count);
 
-            lblNoise.Text = Lang.lgNoise + " " + perSec + "/s";
+            lblNoise.Text = Lang.lgNoise + " " + perSec + Lang.lgPerSecond;
             lblNoise.ForeColor = perSec > 0 ? Color.Orange : Color.Silver;
 
             if (Core.LastPaddleHz < 0)

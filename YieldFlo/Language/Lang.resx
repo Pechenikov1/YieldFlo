@@ -263,6 +263,7 @@ Make sure the elevator is running with no grain.</value></data>
   <data name="lgPdfFilter" xml:space="preserve"><value>PDF Document (*.pdf)|*.pdf</value></data>
   <data name="lgXpsFilter" xml:space="preserve"><value>XPS Document (*.xps)|*.xps</value></data>
   <data name="lgPerHour" xml:space="preserve"><value>/hr</value></data>
+  <data name="lgPerSecond" xml:space="preserve"><value>/s</value></data>
   <!-- Startup -->
   <data name="lgModuleUdpFailed" xml:space="preserve"><value>Module UDP failed to start.</value></data>
   <data name="lgAogUdpFailed" xml:space="preserve"><value>AOG UDP failed to start.</value></data>
