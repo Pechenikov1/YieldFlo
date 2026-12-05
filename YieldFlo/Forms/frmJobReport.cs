@@ -232,7 +232,7 @@ namespace YieldFlo.Forms
                 if (h.id == job.headerId)
                 {
                     double dispW = Props.IsMetric ? h.widthM : h.widthM * 3.28084;
-                    string wu = Props.IsMetric ? "m" : "ft";
+                    string wu = Props.LengthUnit;
                     headerDesc = $"{h.name}  ({dispW:F1} {wu})";
                     break;
                 }

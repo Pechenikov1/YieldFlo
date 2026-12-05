@@ -330,4 +330,13 @@ Make sure the elevator is running with no grain.</value></data>
   <data name="lgJobColon" xml:space="preserve"><value>Job:</value></data>
   <data name="lgDateColon" xml:space="preserve"><value>Date:</value></data>
 
+  <!-- Metric unit symbols (imperial units stay as bu, ac, lbs, ft, mph) -->
+  <data name="lgUnitHa" xml:space="preserve"><value>ha</value></data>
+  <data name="lgUnitT" xml:space="preserve"><value>t</value></data>
+  <data name="lgUnitTHa" xml:space="preserve"><value>t/ha</value></data>
+  <data name="lgUnitKmh" xml:space="preserve"><value>km/h</value></data>
+  <data name="lgUnitKgHl" xml:space="preserve"><value>kg/hL</value></data>
+  <data name="lgUnitKg" xml:space="preserve"><value>kg</value></data>
+  <data name="lgUnitM" xml:space="preserve"><value>m</value></data>
+
 </root>

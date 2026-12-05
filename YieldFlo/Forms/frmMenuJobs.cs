@@ -111,7 +111,7 @@ namespace YieldFlo.Forms
             int cur = cboHeader.SelectedIndex >= 0 ? _headerIds[cboHeader.SelectedIndex] : -1;
             cboHeader.Items.Clear(); _headerIds.Clear();
             foreach (var h in Core.Database.Headers.GetAll())
-            { double w = Props.IsMetric ? h.widthM : h.widthM * 3.28084; string wu = Props.IsMetric ? "m" : "ft"; string wf = Props.IsMetric ? "F2" : "F1"; cboHeader.Items.Add($"{h.name}  ({w.ToString(wf)} {wu})"); _headerIds.Add(h.id); }
+            { double w = Props.IsMetric ? h.widthM : h.widthM * 3.28084; string wu = Props.LengthUnit; string wf = Props.IsMetric ? "F2" : "F1"; cboHeader.Items.Add($"{h.name}  ({w.ToString(wf)} {wu})"); _headerIds.Add(h.id); }
             int idx = _headerIds.IndexOf(cur);
             cboHeader.SelectedIndex = idx >= 0 ? idx : (cboHeader.Items.Count > 0 ? 0 : -1);
         }
@@ -167,7 +167,7 @@ namespace YieldFlo.Forms
             { cboCrop.Items.Add($"{c.name}  ({Props.DisplayTestWeight(c.testWeight):F0} {Props.TestWeightUnit})"); _cropIds.Add(c.id); }
 
             foreach (var h in Core.Database.Headers.GetAll())
-            { double w = Props.IsMetric ? h.widthM : h.widthM * 3.28084; string wu = Props.IsMetric ? "m" : "ft"; string wf = Props.IsMetric ? "F2" : "F1"; cboHeader.Items.Add($"{h.name}  ({w.ToString(wf)} {wu})"); _headerIds.Add(h.id); }
+            { double w = Props.IsMetric ? h.widthM : h.widthM * 3.28084; string wu = Props.LengthUnit; string wf = Props.IsMetric ? "F2" : "F1"; cboHeader.Items.Add($"{h.name}  ({w.ToString(wf)} {wu})"); _headerIds.Add(h.id); }
 
             foreach (var p in Core.Database.Profiles.GetAll())
             { cboProfile.Items.Add(p.name); _profileIds.Add(p.id); }

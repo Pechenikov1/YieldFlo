@@ -330,4 +330,13 @@
   <data name="lgJobColon" xml:space="preserve"><value>Задача:</value></data>
   <data name="lgDateColon" xml:space="preserve"><value>Дата:</value></data>
 
+  <!-- Metric unit symbols (imperial units stay as bu, ac, lbs, ft, mph) -->
+  <data name="lgUnitHa" xml:space="preserve"><value>ха</value></data>
+  <data name="lgUnitT" xml:space="preserve"><value>т</value></data>
+  <data name="lgUnitTHa" xml:space="preserve"><value>т/ха</value></data>
+  <data name="lgUnitKmh" xml:space="preserve"><value>км/ч</value></data>
+  <data name="lgUnitKgHl" xml:space="preserve"><value>кг/хл</value></data>
+  <data name="lgUnitKg" xml:space="preserve"><value>кг</value></data>
+  <data name="lgUnitM" xml:space="preserve"><value>м</value></data>
+
 </root>

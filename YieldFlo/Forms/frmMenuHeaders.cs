@@ -45,7 +45,7 @@ namespace YieldFlo.Forms
         private void frmMenuHeaders_Shown(object sender, EventArgs e)
         {
             KeyboardHelper.Wire(this, txtHeaderName, Lang.lgKbHeaderName);
-            string unit = Props.IsMetric ? "m" : "ft";
+            string unit = Props.LengthUnit;
             NumpadHelper.Wire(this, numWidth, (double)numWidth.Minimum, (double)numWidth.Maximum,
                               1, string.Format(Lang.lgNumHeaderWidth, unit));
             NumpadHelper.Wire(this, numOffset, (double)numOffset.Minimum, (double)numOffset.Maximum,
@@ -57,14 +57,14 @@ namespace YieldFlo.Forms
         {
             if (Props.IsMetric)
             {
-                lblWidthUnit.Text      = "m";
+                lblWidthUnit.Text      = Props.LengthUnit;
                 numWidth.Minimum       = (decimal)0.5;
                 numWidth.Maximum       = 60;
                 numWidth.Increment     = (decimal)0.1;
                 numWidth.DecimalPlaces = 2;
                 numWidth.Value         = System.Math.Max((decimal)0.5, System.Math.Min(60, numWidth.Value));
 
-                lblOffsetUnit.Text      = "m";
+                lblOffsetUnit.Text      = Props.LengthUnit;
                 numOffset.Minimum       = -30;
                 numOffset.Maximum       = 100;
                 numOffset.Increment     = (decimal)0.1;
@@ -73,14 +73,14 @@ namespace YieldFlo.Forms
             }
             else
             {
-                lblWidthUnit.Text      = "ft";
+                lblWidthUnit.Text      = Props.LengthUnit;
                 numWidth.Minimum       = 2;
                 numWidth.Maximum       = 200;
                 numWidth.Increment     = (decimal)0.5;
                 numWidth.DecimalPlaces = 1;
                 numWidth.Value         = System.Math.Max(2, System.Math.Min(200, numWidth.Value));
 
-                lblOffsetUnit.Text      = "ft";
+                lblOffsetUnit.Text      = Props.LengthUnit;
                 numOffset.Minimum       = -100;
                 numOffset.Maximum       = 330;
                 numOffset.Increment     = (decimal)0.5;
@@ -125,7 +125,7 @@ namespace YieldFlo.Forms
         {
             _headers = Core.Database.Headers.GetAll();
             lbHeaders.Items.Clear();
-            string unit = Props.IsMetric ? "m" : "ft";
+            string unit = Props.LengthUnit;
             string fmt  = Props.IsMetric ? "F2" : "F1";
             foreach (var h in _headers)
             {

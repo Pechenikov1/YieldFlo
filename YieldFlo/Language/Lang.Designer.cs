@@ -225,6 +225,15 @@ namespace YieldFlo.Language
         internal static string lgXpsFilter              => Get("lgXpsFilter");
         internal static string lgPerHour                => Get("lgPerHour");
         internal static string lgPerSecond              => Get("lgPerSecond");
+
+        // ── Metric unit symbols ──────────────────────────────────────────────
+        internal static string lgUnitHa                 => Get("lgUnitHa");
+        internal static string lgUnitT                  => Get("lgUnitT");
+        internal static string lgUnitTHa                => Get("lgUnitTHa");
+        internal static string lgUnitKmh                => Get("lgUnitKmh");
+        internal static string lgUnitKgHl               => Get("lgUnitKgHl");
+        internal static string lgUnitKg                 => Get("lgUnitKg");
+        internal static string lgUnitM                  => Get("lgUnitM");
         internal static string lgModuleUdpFailed        => Get("lgModuleUdpFailed");
         internal static string lgAogUdpFailed           => Get("lgAogUdpFailed");
         internal static string lgCouldNotStart          => Get("lgCouldNotStart");

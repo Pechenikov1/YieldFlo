@@ -104,7 +104,7 @@ namespace YieldFlo.Forms
 
         private void ApplyUnits()
         {
-            lblActualUnit.Text = Props.IsMetric ? "kg" : "lbs";
+            lblActualUnit.Text = Props.WeightUnit;
             // Max sensible load: ~500,000 kg or ~1,100,000 lbs
             numActualWeight.Maximum       = Props.IsMetric ? 500000 : 1100000;
             numActualWeight.DecimalPlaces = 0;
