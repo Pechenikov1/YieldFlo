@@ -1,0 +1,97 @@
+<!-- Comm / WiFi setup texts for YieldFlo 1.1.0 – paste inside <root> -->
+  <data name="lgCommButton" xml:space="preserve"><value>Comm</value></data>
+  <data name="lgEnabled" xml:space="preserve"><value>Enabled</value></data>
+  <data name="lgModuleStatusNone" xml:space="preserve"><value>Module: --</value></data>
+  <data name="lgModuleNotInUse" xml:space="preserve"><value>Module: Not in use</value></data>
+  <data name="lgModuleConnected" xml:space="preserve"><value>Module: Connected{0}</value></data>
+  <data name="lgModuleNotConnected" xml:space="preserve"><value>Module: Not Connected{0}</value></data>
+  <data name="lgWifiInfoComm" xml:space="preserve"><value>Connect the PC to the module's access point, a WiFi network, or wired Ethernet (W5500). The module's own page is at http://192.168.200.1 on its access point.</value></data>
+  <data name="lgSetUpModuleWifi" xml:space="preserve"><value>Set Up Module WiFi</value></data>
+  <data name="lgTabletHotspot" xml:space="preserve"><value>Tablet Hotspot</value></data>
+  <data name="lgHotspotNone" xml:space="preserve"><value>Hotspot: --</value></data>
+  <data name="lgHotspotWorking" xml:space="preserve"><value>Hotspot: working...</value></data>
+  <data name="lgHotspotStarting" xml:space="preserve"><value>Hotspot: starting...</value></data>
+  <data name="lgHotspotOn" xml:space="preserve"><value>Hotspot: On  {0}</value></data>
+  <data name="lgHotspotOff" xml:space="preserve"><value>Hotspot: Off</value></data>
+  <data name="lgHotspotRetrying" xml:space="preserve"><value>, retrying</value></data>
+  <data name="lgHotspotNot24" xml:space="preserve"><value>  (not 2.4 GHz, module can't join)</value></data>
+  <data name="lgHotspotFirewall" xml:space="preserve"><value>  (firewall is blocking module data, press Save to allow it)</value></data>
+  <data name="lgHotspotBand5" xml:space="preserve"><value>Hotspot: {0}.  This PC is on {1} at 5 GHz. Set the PC's WiFi to 2.4 GHz (see Help).</value></data>
+  <data name="lgOpenBrowserFailed" xml:space="preserve"><value>Could not open the browser: {0}</value></data>
+  <data name="lgModulePage" xml:space="preserve"><value>Module Page</value></data>
+  <data name="lgModuleOfferPrompt" xml:space="preserve"><value>A module is in range but not sending data:  {0}
+
+Set up its WiFi now? It takes about a minute.</value></data>
+  <data name="lgModuleWifiSetup" xml:space="preserve"><value>Module WiFi Setup</value></data>
+  <data name="lgFirewallPrompt" xml:space="preserve"><value>Windows Firewall is blocking module data from the tablet hotspot.
+
+Allow it now? Windows will ask for permission.</value></data>
+  <data name="lgBand5Help" xml:space="preserve"><value>This PC is connected to {0} on 5 GHz, so the module may not be able to join the tablet hotspot.
+
+Set this PC's WiFi to use 2.4 GHz:
+1. Press Windows+R, type ncpa.cpl and press Enter.
+2. Right-click Wi-Fi and choose Properties, then Configure, then the Advanced tab.
+3. Set Preferred Band to Prefer 2.4GHz band. On some PCs it is called Band or Wireless Mode.
+4. Press OK and wait for the PC to reconnect to {0}.
+
+Or set {0} itself to 2.4 GHz, if the phone or router has that setting.</value></data>
+  <data name="lgHotspotDefaultName" xml:space="preserve"><value>YieldFlo hotspot</value></data>
+  <data name="lgNetworkPassword" xml:space="preserve"><value>Network password</value></data>
+  <data name="lgHotspotPassword" xml:space="preserve"><value>Hotspot password</value></data>
+  <data name="lgLocked" xml:space="preserve"><value>   locked</value></data>
+  <data name="lgNoWifiAdapter" xml:space="preserve"><value>No WiFi adapter found on this PC.</value></data>
+  <data name="lgPcNotOnWifi" xml:space="preserve"><value>This PC is not on a WiFi network. Connect to the network the module should use, then reopen this page.</value></data>
+  <data name="lgNetworkForModule" xml:space="preserve"><value>Network for the module:  {0}   (channel {1})</value></data>
+  <data name="lgNetworkForModuleHotspot" xml:space="preserve"><value>Network for the module:  {0}   (tablet hotspot)</value></data>
+  <data name="lgReadingHotspot" xml:space="preserve"><value>Reading the tablet hotspot ...</value></data>
+  <data name="lgReadHotspotFailed" xml:space="preserve"><value>Could not read the tablet hotspot. Check it on the Comm page.</value></data>
+  <data name="lgScanning" xml:space="preserve"><value>Scanning ...</value></data>
+  <data name="lgNoModulesFound" xml:space="preserve"><value>No modules found — is the module powered up?</value></data>
+  <data name="lgSelectModuleFirst" xml:space="preserve"><value>Select a module first.</value></data>
+  <data name="lgHotspotNotRead" xml:space="preserve"><value>The tablet hotspot could not be read.</value></data>
+  <data name="lgEnterPasswordFor" xml:space="preserve"><value>Enter the password for {0}.</value></data>
+  <data name="lgPasswordTooLong" xml:space="preserve"><value>That password is longer than 63 characters, which is more than the module can store.</value></data>
+  <data name="lgSsidTooLong" xml:space="preserve"><value>That network name is longer than 32 characters, which is more than the module can store.</value></data>
+  <data name="lgJobRecordingNoWifi" xml:space="preserve"><value>A job is recording. Stop recording before setting up WiFi.</value></data>
+  <data name="lgSendHotspotPrompt" xml:space="preserve"><value>Send the tablet hotspot's details to {0}?
+
+Module data stops for about a minute.</value></data>
+  <data name="lgSendHotspotPromptUplink" xml:space="preserve"><value>Send the tablet hotspot's details to {0}?
+
+Module data stops for about a minute, and so does anything using {1}, including GPS corrections.</value></data>
+  <data name="lgSendNetworkPrompt" xml:space="preserve"><value>Send the details of {0} to {1}?
+
+This PC leaves {0} for about a minute, so anything using that network — including GPS corrections — stops until it is back.</value></data>
+  <data name="lgChangesToWifi" xml:space="preserve"><value>If the module is on CAN or Ethernet, it changes to WiFi.</value></data>
+  <data name="lgModuleOnNetwork" xml:space="preserve"><value>The module is on {0} and sending data.</value></data>
+  <data name="lgPasswordRefusedBy" xml:space="preserve"><value>{0} refused the password.
+
+Check it and try again. The module keeps trying in the background.</value></data>
+  <data name="lgModuleHotspotFailed" xml:space="preserve"><value>Could not get onto the module's hotspot.
+
+{0}
+
+If the hotspot has a password, enter it above.</value></data>
+  <data name="lgSetupIncomplete" xml:space="preserve"><value>Setup did not complete. See the log.</value></data>
+  <data name="lgCancelling" xml:space="preserve"><value>Cancelling ...</value></data>
+  <data name="lgCancellingHotspot" xml:space="preserve"><value>Cancelling — turning the tablet hotspot back on if needed ...</value></data>
+  <data name="lgCancellingRejoin" xml:space="preserve"><value>Cancelling — putting this PC back on {0} if needed ...</value></data>
+  <data name="lgCancelledNoRejoin" xml:space="preserve"><value>Cancelled, but this PC could not get back onto {0}.</value></data>
+  <data name="lgJoining" xml:space="preserve"><value>Joining {0} ...</value></data>
+  <data name="lgJoinHotspotFailed" xml:space="preserve"><value>Could not join the hotspot: {0}</value></data>
+  <data name="lgNoDhcp" xml:space="preserve"><value>Joined, but the hotspot handed out no address.</value></data>
+  <data name="lgSendingCredentials" xml:space="preserve"><value>Sending network name and password ...</value></data>
+  <data name="lgModulePageNoAnswer" xml:space="preserve"><value>The module's settings page did not answer: {0}</value></data>
+  <data name="lgHotspotNotBack" xml:space="preserve"><value>The module has the details, but the tablet hotspot did not come back on. Check it on the Comm page; the module joins once it is on.</value></data>
+  <data name="lgWaitingForModule" xml:space="preserve"><value>Waiting up to {0} s for the module on {1} ...</value></data>
+  <data name="lgNothingArrived" xml:space="preserve"><value>Nothing arrived. Asking the module why ...</value></data>
+  <data name="lgModuleRetryAsked" xml:space="preserve"><value>Asked the module to try again. Waiting up to {0} s ...</value></data>
+  <data name="lgSetupComplete" xml:space="preserve"><value>Module is sending data. Setup complete.</value></data>
+  <data name="lgReconnectingPc" xml:space="preserve"><value>Reconnecting this PC to {0} ...</value></data>
+  <data name="lgTurningHotspotOn" xml:space="preserve"><value>Turning the tablet hotspot back on ...</value></data>
+  <data name="lgNoPacketsHelp" xml:space="preserve"><value>The module joined {0} but its data is not reaching the PC. Check the Windows Firewall rule for UDP 30100 on this network, and whether the access point blocks traffic between clients.</value></data>
+  <data name="lgNotJoinedHelp" xml:space="preserve"><value>The module has the credentials but has not joined {0}.
+
+The module uses one radio for its own hotspot and for finding the network, so it searches slowly while anything is connected to its hotspot. Stay off the module's hotspot and give it a minute.
+
+Otherwise check the password, and that the network is in range of the module. A network with no 2.4 GHz band cannot be joined at all.</value></data>

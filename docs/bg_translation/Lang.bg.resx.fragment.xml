@@ -1,0 +1,97 @@
+<!-- Comm / WiFi setup texts for YieldFlo 1.1.0 – paste inside <root> -->
+  <data name="lgCommButton" xml:space="preserve"><value>Комуникация</value></data>
+  <data name="lgEnabled" xml:space="preserve"><value>Включено</value></data>
+  <data name="lgModuleStatusNone" xml:space="preserve"><value>Модул: --</value></data>
+  <data name="lgModuleNotInUse" xml:space="preserve"><value>Модул: не се използва</value></data>
+  <data name="lgModuleConnected" xml:space="preserve"><value>Модул: свързан{0}</value></data>
+  <data name="lgModuleNotConnected" xml:space="preserve"><value>Модул: не е свързан{0}</value></data>
+  <data name="lgWifiInfoComm" xml:space="preserve"><value>Свържете компютъра към точката за достъп на модула, към WiFi мрежа или чрез кабелен Ethernet (W5500). Страницата на модула е на http://192.168.200.1 през неговата точка за достъп.</value></data>
+  <data name="lgSetUpModuleWifi" xml:space="preserve"><value>Настрой WiFi на модула</value></data>
+  <data name="lgTabletHotspot" xml:space="preserve"><value>Точка за достъп на таблета</value></data>
+  <data name="lgHotspotNone" xml:space="preserve"><value>Точка за достъп: --</value></data>
+  <data name="lgHotspotWorking" xml:space="preserve"><value>Точка за достъп: изчакване...</value></data>
+  <data name="lgHotspotStarting" xml:space="preserve"><value>Точка за достъп: стартира...</value></data>
+  <data name="lgHotspotOn" xml:space="preserve"><value>Точка за достъп: вкл.  {0}</value></data>
+  <data name="lgHotspotOff" xml:space="preserve"><value>Точка за достъп: изкл.</value></data>
+  <data name="lgHotspotRetrying" xml:space="preserve"><value>, нов опит</value></data>
+  <data name="lgHotspotNot24" xml:space="preserve"><value>  (не е 2,4 GHz, модулът не може да се свърже)</value></data>
+  <data name="lgHotspotFirewall" xml:space="preserve"><value>  (защитната стена блокира данните от модула – натиснете „Запази“, за да ги разрешите)</value></data>
+  <data name="lgHotspotBand5" xml:space="preserve"><value>Точка за достъп: {0}.  Компютърът е на {1} на 5 GHz. Превключете WiFi на компютъра на 2,4 GHz (вижте Помощ).</value></data>
+  <data name="lgOpenBrowserFailed" xml:space="preserve"><value>Браузърът не можа да се отвори: {0}</value></data>
+  <data name="lgModulePage" xml:space="preserve"><value>Страница на модула</value></data>
+  <data name="lgModuleOfferPrompt" xml:space="preserve"><value>Има модул в обхват, но не изпраща данни:  {0}
+
+Да се настрои ли сега неговият WiFi? Отнема около минута.</value></data>
+  <data name="lgModuleWifiSetup" xml:space="preserve"><value>Настройка на WiFi на модула</value></data>
+  <data name="lgFirewallPrompt" xml:space="preserve"><value>Защитната стена на Windows блокира данните от модула през точката за достъп на таблета.
+
+Да се разрешат ли сега? Windows ще поиска разрешение.</value></data>
+  <data name="lgBand5Help" xml:space="preserve"><value>Компютърът е свързан към {0} на 5 GHz, затова модулът може да не успее да се свърже към точката за достъп на таблета.
+
+Настройте WiFi на компютъра да използва 2,4 GHz:
+1. Натиснете Windows+R, въведете ncpa.cpl и натиснете Enter.
+2. Щракнете с десния бутон върху Wi-Fi и изберете Properties (Свойства), след това Configure (Конфигуриране) и раздела Advanced (Разширени).
+3. Задайте Preferred Band на Prefer 2.4GHz band. На някои компютри настройката се казва Band или Wireless Mode.
+4. Натиснете OK и изчакайте компютърът да се свърже отново към {0}.
+
+Или превключете самата {0} на 2,4 GHz, ако телефонът или рутерът има такава настройка.</value></data>
+  <data name="lgHotspotDefaultName" xml:space="preserve"><value>Точка за достъп YieldFlo</value></data>
+  <data name="lgNetworkPassword" xml:space="preserve"><value>Парола на мрежата</value></data>
+  <data name="lgHotspotPassword" xml:space="preserve"><value>Парола на точката за достъп</value></data>
+  <data name="lgLocked" xml:space="preserve"><value>   заключена</value></data>
+  <data name="lgNoWifiAdapter" xml:space="preserve"><value>На този компютър не е открит WiFi адаптер.</value></data>
+  <data name="lgPcNotOnWifi" xml:space="preserve"><value>Компютърът не е свързан към WiFi мрежа. Свържете се към мрежата, която модулът трябва да използва, и отворете тази страница отново.</value></data>
+  <data name="lgNetworkForModule" xml:space="preserve"><value>Мрежа за модула:  {0}   (канал {1})</value></data>
+  <data name="lgNetworkForModuleHotspot" xml:space="preserve"><value>Мрежа за модула:  {0}   (точка за достъп на таблета)</value></data>
+  <data name="lgReadingHotspot" xml:space="preserve"><value>Четене на точката за достъп на таблета ...</value></data>
+  <data name="lgReadHotspotFailed" xml:space="preserve"><value>Точката за достъп на таблета не можа да бъде прочетена. Проверете я на страницата „Комуникация“.</value></data>
+  <data name="lgScanning" xml:space="preserve"><value>Търсене ...</value></data>
+  <data name="lgNoModulesFound" xml:space="preserve"><value>Не са открити модули — захранен ли е модулът?</value></data>
+  <data name="lgSelectModuleFirst" xml:space="preserve"><value>Първо изберете модул.</value></data>
+  <data name="lgHotspotNotRead" xml:space="preserve"><value>Точката за достъп на таблета не можа да бъде прочетена.</value></data>
+  <data name="lgEnterPasswordFor" xml:space="preserve"><value>Въведете паролата за {0}.</value></data>
+  <data name="lgPasswordTooLong" xml:space="preserve"><value>Паролата е по-дълга от 63 знака – повече, отколкото модулът може да запази.</value></data>
+  <data name="lgSsidTooLong" xml:space="preserve"><value>Името на мрежата е по-дълго от 32 знака – повече, отколкото модулът може да запази.</value></data>
+  <data name="lgJobRecordingNoWifi" xml:space="preserve"><value>Задача записва. Спрете записа, преди да настройвате WiFi.</value></data>
+  <data name="lgSendHotspotPrompt" xml:space="preserve"><value>Да се изпратят ли данните на точката за достъп на таблета към {0}?
+
+Данните от модула спират за около минута.</value></data>
+  <data name="lgSendHotspotPromptUplink" xml:space="preserve"><value>Да се изпратят ли данните на точката за достъп на таблета към {0}?
+
+Данните от модула спират за около минута, както и всичко, което използва {1}, включително GPS корекциите.</value></data>
+  <data name="lgSendNetworkPrompt" xml:space="preserve"><value>Да се изпратят ли данните на {0} към {1}?
+
+Компютърът напуска {0} за около минута, затова всичко, което използва тази мрежа — включително GPS корекциите — спира, докато се върне.</value></data>
+  <data name="lgChangesToWifi" xml:space="preserve"><value>Ако модулът е на CAN или Ethernet, той се превключва на WiFi.</value></data>
+  <data name="lgModuleOnNetwork" xml:space="preserve"><value>Модулът е в {0} и изпраща данни.</value></data>
+  <data name="lgPasswordRefusedBy" xml:space="preserve"><value>{0} отхвърли паролата.
+
+Проверете я и опитайте отново. Модулът продължава да опитва във фонов режим.</value></data>
+  <data name="lgModuleHotspotFailed" xml:space="preserve"><value>Не можа да се осъществи връзка с точката за достъп на модула.
+
+{0}
+
+Ако точката за достъп има парола, въведете я по-горе.</value></data>
+  <data name="lgSetupIncomplete" xml:space="preserve"><value>Настройката не завърши. Вижте дневника.</value></data>
+  <data name="lgCancelling" xml:space="preserve"><value>Отказване ...</value></data>
+  <data name="lgCancellingHotspot" xml:space="preserve"><value>Отказване — точката за достъп на таблета се включва отново, ако е нужно ...</value></data>
+  <data name="lgCancellingRejoin" xml:space="preserve"><value>Отказване — компютърът се връща в {0}, ако е нужно ...</value></data>
+  <data name="lgCancelledNoRejoin" xml:space="preserve"><value>Отказано, но компютърът не успя да се върне в {0}.</value></data>
+  <data name="lgJoining" xml:space="preserve"><value>Свързване към {0} ...</value></data>
+  <data name="lgJoinHotspotFailed" xml:space="preserve"><value>Неуспешно свързване към точката за достъп: {0}</value></data>
+  <data name="lgNoDhcp" xml:space="preserve"><value>Свързан, но точката за достъп не даде IP адрес.</value></data>
+  <data name="lgSendingCredentials" xml:space="preserve"><value>Изпращане на името и паролата на мрежата ...</value></data>
+  <data name="lgModulePageNoAnswer" xml:space="preserve"><value>Страницата с настройки на модула не отговори: {0}</value></data>
+  <data name="lgHotspotNotBack" xml:space="preserve"><value>Модулът има данните, но точката за достъп на таблета не се включи отново. Проверете я на страницата „Комуникация“; модулът ще се свърже, щом тя се включи.</value></data>
+  <data name="lgWaitingForModule" xml:space="preserve"><value>Изчакване до {0} сек. за модула в {1} ...</value></data>
+  <data name="lgNothingArrived" xml:space="preserve"><value>Не пристигнаха данни. Модулът се пита защо ...</value></data>
+  <data name="lgModuleRetryAsked" xml:space="preserve"><value>Поискан е нов опит от модула. Изчакване до {0} сек. ...</value></data>
+  <data name="lgSetupComplete" xml:space="preserve"><value>Модулът изпраща данни. Настройката е завършена.</value></data>
+  <data name="lgReconnectingPc" xml:space="preserve"><value>Компютърът се свързва отново към {0} ...</value></data>
+  <data name="lgTurningHotspotOn" xml:space="preserve"><value>Точката за достъп на таблета се включва отново ...</value></data>
+  <data name="lgNoPacketsHelp" xml:space="preserve"><value>Модулът се свърза към {0}, но данните му не стигат до компютъра. Проверете правилото на защитната стена на Windows за UDP 30100 в тази мрежа и дали точката за достъп блокира трафика между клиентите.</value></data>
+  <data name="lgNotJoinedHelp" xml:space="preserve"><value>Модулът има данните за достъп, но не се е свързал към {0}.
+
+Модулът използва едно радио и за собствената си точка за достъп, и за търсене на мрежата, затова търси бавно, докато нещо е свързано към точката му за достъп. Не се свързвайте към точката за достъп на модула и изчакайте минута.
+
+Иначе проверете паролата и дали мрежата е в обхвата на модула. Към мрежа без лента 2,4 GHz модулът изобщо не може да се свърже.</value></data>
